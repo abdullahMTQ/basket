@@ -1,0 +1,95 @@
+🧺 BASKET — Quick Guide
+
+
+WHAT IS BASKET?
+
+Basket is a small, portable helper for Windows.
+It lets you collect files and folders in one place,
+keep them safe across app restarts, and drag each one
+wherever you need it — one by one, to different places.
+
+Basket does NOT copy, move, or delete your real files.
+It only holds a temporary reference until you decide
+where each item should go.
+
+
+HOW TO START
+
+1. Extract the Basket folder anywhere you like.
+2. Double-click "Launch.bat".
+3. Basket opens. No installation needed.
+
+Tip: You can move the whole Basket folder to another
+location or drive at any time. It will still work.
+
+
+HOW TO ADD ITEMS
+
+You can add files or folders in two ways:
+
+• Drag & Drop:
+  Drag files/folders from Windows Explorer and drop
+  them onto the "ADD TO BASKET" area.
+
+• Browse:
+  Click the "ADD TO BASKET" area, then choose
+  "Add File..." or "Add Folder...".
+
+You can add as many items as you want.
+Each item stays independent.
+
+
+HOW TO USE ITEMS
+
+When you are ready, simply drag an item out of Basket
+and drop it wherever you need it:
+
+• Into a folder
+• Into an email attachment area
+• Into a browser upload field
+• Into a chat or AI tool
+• Into any app that accepts files
+
+Each item can go to a different destination.
+After a successful drop, that item is removed
+from Basket automatically. The other items stay.
+
+
+HOW TO REMOVE ITEMS
+
+• Click the [X] button next to an item to remove
+  only that item from Basket.
+
+• Click [Clear] to remove all items from Basket.
+
+Important:
+Removing an item from Basket does NOT delete
+the actual file or folder from your computer.
+
+
+YOUR ITEMS SURVIVE RESTARTS
+
+You can close Basket, restart your computer,
+and open Basket again later.
+Your items will still be there.
+
+
+INBOX
+
+The [INBOX] button in the top-right corner shows
+announcements and updates from the developer.
+It requires internet. If you are offline, Basket
+still works normally.
+
+
+FINAL NOTE
+
+This software is provided as-is, with care and good
+intentions, but without any guarantees or warranty.
+We are not responsible for any loss, damage, or
+issues that may arise from using it. By using this
+software, you accept this condition. If you do not
+agree, please do not use it.
+
+Thank you for trying Basket. 🧺
+Collect now. Decide where later.

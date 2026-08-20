@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+venv/
+
+# Build artifacts
+build/
+dist/
+*.spec
+
+# Old stray build output at root
+Basket.exe
+_internal/
+
+# Runtime data (personal)
+BasketData/
